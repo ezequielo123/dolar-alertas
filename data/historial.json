@@ -6627,6 +6627,8 @@
     "oficialVenta": 1630,
     "blueCompra": 1660,
     "blueVenta": 1680,
-    "brecha": 3.07
+    "brecha": 3.07,
+    "aperturaOficial": 1630,
+    "aperturaBlue": 1680
   }
 ]
