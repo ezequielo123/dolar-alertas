@@ -6629,6 +6629,8 @@
     "blueVenta": 1680,
     "brecha": 3.07,
     "aperturaOficial": 1630,
-    "aperturaBlue": 1680
+    "aperturaBlue": 1680,
+    "cierreOficial": 1630,
+    "cierreBlue": 1680
   }
 ]
