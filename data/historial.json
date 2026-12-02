@@ -6627,12 +6627,14 @@
   },
   {
     "fecha": "2026-12-02",
-    "oficialCompra": 1590,
-    "oficialVenta": 1640,
-    "blueCompra": 1645,
-    "blueVenta": 1665,
+    "oficialCompra": 1595,
+    "oficialVenta": 1645,
+    "blueCompra": 1650,
+    "blueVenta": 1670,
     "brecha": 1.52,
     "aperturaOficial": 1640,
-    "aperturaBlue": 1665
+    "aperturaBlue": 1665,
+    "cierreOficial": 1645,
+    "cierreBlue": 1670
   }
 ]
