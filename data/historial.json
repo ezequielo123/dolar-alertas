@@ -6633,10 +6633,12 @@
     "fecha": "2026-12-03",
     "oficialCompra": 1595,
     "oficialVenta": 1645,
-    "blueCompra": 1655,
-    "blueVenta": 1675,
-    "brecha": 1.82,
+    "blueCompra": 1645,
+    "blueVenta": 1665,
+    "brecha": 1.22,
     "aperturaOficial": 1645,
-    "aperturaBlue": 1675
+    "aperturaBlue": 1675,
+    "cierreOficial": 1645,
+    "cierreBlue": 1665
   }
 ]
