@@ -1,9 +1,9 @@
 {
   "apertura": {
-    "fecha": "2026-12-11",
-    "hora": "11/12/2026 04:13",
+    "fecha": "2026-12-15",
+    "hora": "15/12/2026 08:35",
     "oficial": 1655,
-    "blue": 1670
+    "blue": 1700
   },
   "cierre": {
     "fecha": "2026-12-11",
@@ -13,10 +13,10 @@
   },
   "ancla": {
     "fecha": "2026-12-15",
-    "hora": "15/12/2026 08:17",
+    "hora": "15/12/2026 08:35",
     "oficial": 1655,
     "blue": 1700,
-    "motivo": "primera lectura del día"
+    "motivo": "apertura"
   },
   "saltos": [],
   "cac": {
