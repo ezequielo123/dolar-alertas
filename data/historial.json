@@ -6655,10 +6655,12 @@
     "fecha": "2026-12-15",
     "oficialCompra": 1605,
     "oficialVenta": 1655,
-    "blueCompra": 1680,
-    "blueVenta": 1700,
-    "brecha": 2.72,
+    "blueCompra": 1685,
+    "blueVenta": 1705,
+    "brecha": 3.02,
     "aperturaOficial": 1655,
-    "aperturaBlue": 1700
+    "aperturaBlue": 1700,
+    "cierreOficial": 1655,
+    "cierreBlue": 1705
   }
 ]
