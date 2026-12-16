@@ -1,9 +1,9 @@
 {
   "apertura": {
     "fecha": "2026-12-16",
-    "hora": "16/12/2026 04:06",
-    "oficial": 1650,
-    "blue": 1705
+    "hora": "16/12/2026 19:16",
+    "oficial": 1645,
+    "blue": 1700
   },
   "cierre": {
     "fecha": "2026-12-16",
@@ -13,9 +13,9 @@
   },
   "ancla": {
     "fecha": "2026-12-16",
-    "hora": "16/12/2026 04:06",
-    "oficial": 1650,
-    "blue": 1705,
+    "hora": "16/12/2026 19:16",
+    "oficial": 1645,
+    "blue": 1700,
     "motivo": "apertura"
   },
   "saltos": [],
