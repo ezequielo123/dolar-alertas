@@ -6663,8 +6663,10 @@
     "fecha": "2026-12-17",
     "oficialCompra": 1595,
     "oficialVenta": 1645,
-    "blueCompra": 1680,
-    "blueVenta": 1700,
-    "brecha": 3.34
+    "blueCompra": 1675,
+    "blueVenta": 1695,
+    "brecha": 3.04,
+    "aperturaOficial": 1645,
+    "aperturaBlue": 1695
   }
 ]
