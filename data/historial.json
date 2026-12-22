@@ -1,13 +1,5 @@
 [
   {
-    "fecha": "2024-09-10",
-    "oficialCompra": 938,
-    "oficialVenta": 978,
-    "blueCompra": 1260,
-    "blueVenta": 1280,
-    "brecha": 30.88
-  },
-  {
     "fecha": "2024-09-11",
     "oficialCompra": 938,
     "oficialVenta": 978,
@@ -6678,5 +6670,13 @@
     "aperturaBlue": 1705,
     "cierreOficial": 1655,
     "cierreBlue": 1705
+  },
+  {
+    "fecha": "2026-12-22",
+    "oficialCompra": 1605,
+    "oficialVenta": 1655,
+    "blueCompra": 1685,
+    "blueVenta": 1705,
+    "brecha": 3.02
   }
 ]
